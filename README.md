@@ -2,6 +2,13 @@
 
 Et komplett Python 3-prosjekt uten eksterne avhengigheter (kun standardbiblioteket) for å analysere `(x, y)`-sensordata og genererte funksjonsverdier ved å se etter **repeterende desimalmønstre**.
 
+## Bilder
+
+<img width="956" height="540" alt="image" src="https://github.com/user-attachments/assets/862872a1-b504-4416-a719-35b6221482de" />
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/e5f44f85-ef65-440f-9dbe-e3845792e152" />
+<img width="959" height="537" alt="image" src="https://github.com/user-attachments/assets/feeb90c4-eee6-48b7-9b6c-f5e975827fe3" />
+<img width="959" height="545" alt="image" src="https://github.com/user-attachments/assets/93dddcb1-c6db-49b3-8060-d85d7bb75eaa" />
+
 ## Funksjoner
 
 - **Mønsteranalyse og sannsynlighet**: Tar inn `(x, y)`-data og returnerer en liste med `(x, y, sannsynlighet)` basert på avsluttende nuller og periodiske repeterende siffersekvenser (inkludert støtte for avrundet siste siffer, f.eks. `2/3 ≈ 0.66666667`).
